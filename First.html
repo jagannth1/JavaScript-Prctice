@@ -1,0 +1,64 @@
+<html>
+    <head>
+       <title>First Js</title>
+       <!-- <script src="./myscript.js"></script> -->
+    </head>
+    <body>
+        <!-- <input type="text" name="firstname" id="firstname" placeholder="FirstName">
+        <p id="para1"></p>
+        <button type="button" onclick="display()">CLICK</button> -->
+
+
+
+        <script>
+        //    let para = document.createElement('p');
+        //    para.innerHTML = "D JAGANNATH";
+        //    document.body.append(para);
+
+        // let im = document.createElement('img');
+        //    im.src = "./photograph.jpeg";
+        //    document.body.append(im);
+
+        //Callback
+        //arrow function () => {};
+        //callback hell or pyramid of doom
+        loadScript(function(){
+            disp();
+        });
+        
+
+       function loadScript(Callback  ){
+        let myscript1 = document.createElement('script');
+           myscript1.src = "./myscript.js";
+           document.head.append(myscript1);
+           myscript1.onload = () => Callback;
+       }
+
+          
+
+           
+
+
+
+
+
+
+
+
+
+
+            // function display(){
+            //     var firstname = document.getElementById("firstname").value;
+            //     if(firstname == ""){
+            //        document.getElementById("para1").innerHTML = "First Name is required";
+            //        document.getElementById("para1").style.color = "red";
+            //     }
+            //     else{
+            //          document.getElementById("para1").innerHTML = firstname;
+            //          document.getElementById("para1").style.color = "green";
+            //     }
+                        
+            // };
+        </script>
+    </body>
+</html>

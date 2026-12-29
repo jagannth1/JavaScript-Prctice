@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>Practice</title>
+    </head>
+    <body>
+        <script>
+           let mata = new Promise((resolve, reject) => {
+            let status = true;
+            if(status){
+                resolve('data loaded successfully');
+
+            }
+            else{
+                reject('error while loading the data');
+            }
+           })
+           
+           mata.then(Response => console.log(Response)).catch(error => console.log(error));
+        </script>
+    </body>
+</html>
