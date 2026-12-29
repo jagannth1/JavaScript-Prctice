@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>JS Practice</title>
+    </head>
+    <body>
+        <input type="text" name="fouthhtml" id="fourthhtml" onkeyup="hello()">
+        <script>
+            function diplay(){
+                console.log("Jagannath");
+            }
+            let stop = setTimeout(diplay, 3000);
+
+            clearTimeout(stop);
+
+            function show(){
+                console.log("Hii!");
+                console.log("Good Morning");
+            }
+
+           let timeout = setInterval(show, 3000)
+            clearInterval(timeout);
+
+  let timer;
+                
+            function hello(){
+               clearTimeout(timer);
+                timer = setTimeout(() => {
+                    console.log("hello");
+                }, 2000);
+            }
+
+            
+        </script>
+    </body>
+</html>
